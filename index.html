@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex" />
+  <title>RAIKU COFFEE — Dark Roast</title>
+  <!-- AOS -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@200;300;400;500&family=Noto+Serif+JP:wght@200;300;400&family=Cormorant+Garamond:ital,wght@0,200;0,300;0,400;1,200;1,300;1,400&display=swap" rel="stylesheet">
+  <!-- スタイルシート -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+
+  <!-- NAV
+  ================================================ -->
+  <header class="nav" id="nav">
+    <a class="nav__logo" href="#top">
+      <p class="nav__title">RAIKU COFFEE</p>
+      <p class="nav__subtitle">DARK ROAST SERIES</p>
+    </a>
+
+    <!-- デスクトップメニュー -->
+    <ul class="nav__menu">
+      <li class="nav__menu-item"><a class="nav__menu-link" href="#concept">CONCEPT</a></li>
+      <li class="nav__menu-item"><a href="#menu"    class="nav__menu-link">MENU</a></li>
+      <li class="nav__menu-item"><a href="#story"   class="nav__menu-link">STORY</a></li>
+      <li class="nav__menu-item"><a href="#access"  class="nav__menu-link">ACCESS</a></li>
+      <li class="nav__menu-item"><a href="#access"  class="nav__cta">RESERVE</a></li>
+    </ul>
+
+    <!-- ハンバーガーボタン（モバイル） -->
+    <button class="nav__hamburger" id="hamburger" aria-label="メニューを開く" aria-expanded="false">
+      <span class="nav__hamburger-line"></span>
+      <span class="nav__hamburger-line"></span>
+      <span class="nav__hamburger-line"></span>
+    </button>
+  </header>
+
+  <!-- モバイルドロワー -->
+  <nav class="nav__drawer" id="drawer" aria-hidden="true">
+    <button class="nav__drawer-close" id="drawerClose" aria-label="メニューを閉じる">&times;</button>
+    <a href="#concept" class="nav__drawer-link">CONCEPT</a>
+    <a href="#menu"    class="nav__drawer-link">MENU</a>
+    <a href="#story"   class="nav__drawer-link">STORY</a>
+    <a href="#access"  class="nav__drawer-link">ACCESS</a>
+    <a href="#access"  class="nav__drawer-link nav__drawer-link--cta">RESERVE</a>
+  </nav>
+
+
+  <!-- HERO
+  ================================================ -->
+  <section class="hero" id="top">
+    <img class="hero__bg" src="img/hero.jpg" alt="カフェの夜の雰囲気">
+    <div class="hero__overlay"></div>
+    <div class="hero__content" data-aos="fade-up" data-aos-delay="200">
+      <p class="hero__eyebrow">SPECIALTY COFFEE · SAPPORO · EST. 2025</p>
+      <h1 class="hero__heading">
+        <span class="hero__heading-line">Dark.</span>
+        <span class="hero__heading-line hero__heading-line--accent">Rich.</span>
+        <span class="hero__heading-line">Unforgettable.</span>
+      </h1>
+      <p class="hero__body">深みのあるダークローストが、夜をよりふかくする。</p>
+      <div class="hero__actions">
+        <a class="hero__btn hero__btn--primary" href="">MENU を見る</a>
+        <a class="hero__btn hero__btn--ghost" href="">CONCEPT</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- CONCEPT
+  ================================================ -->
+  <section class="concept" id="concept">
+
+    <!-- Row 1: 画像左 / テキスト右 -->
+    <div class="concept__row">
+      <div class="concept__media" data-aos="fade-right">
+        <img class="concept__media-img" src="img/deep-beans02.jpg" alt="コーヒー豆のクローズアップ">
+      </div>
+      <div class="concept__body" data-aos="fade-left" data-aos-delay="100">
+        <p class="concept__eyebrow">01 / DARK PHILOSOPHY</p>
+        <h2 class="concept__heading">Embrace<br>the Dark.</h2>
+        <p class="concept__text">深煎りとは、豆の持つすべてのポテンシャルを引き出す行為。RAIKU COFFEEのダークローストは、苦みの奥にある甘みと複雑さを追求します。</p>
+        <div class="concept__footer">
+          <span class="concept__rule"></span>
+          <span class="concept__note">DARK ROAST ONLY</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Row 2: 画像右 / テキスト左 -->
+    <div class="concept__row concept__row--reverse">
+      <div class="concept__body concept__body--alt" data-aos="fade-right">
+        <p class="concept__eyebrow">02 / NIGHT ROAST</p>
+        <h2 class="concept__heading">The Night<br>Before.</h2>
+        <p class="concept__text">夜の静寂の中で焙煎する。昼間の騒音がなくなった時間帯に、豆の声に耳を傾けながら火を調整する。それがRAIKUのリチュアル。</p>
+      </div>
+      <div class="concept__media" data-aos="fade-left" data-aos-delay="100">
+        <img src="img/roasting.jpg" alt="夜の焙煎の様子" class="concept__media-img">
+      </div>
+    </div>
+
+  </section>
+
+
+  <!-- MENU
+  ================================================ -->
+  <section class="menu" id="menu">
+    <div class="menu__inner">
+
+      <header class="menu__header" data-aos="fade-up">
+        <p class="menu__eyebrow">DARK MENU</p>
+        <h2 class="menu__heading">For the Night Owls.</h2>
+      </header>
+
+      <div class="menu__grid">
+        <!-- カード 1 -->
+        <article class="menu__card" data-aos="fade-up" data-aos-delay="50">
+          <img class="menu__card-img" src="img/dark-drip.jpg" alt="ダークドリップ">
+          <div class="menu__card-body">
+            <h3 class="menu__card-name">ダークドリップ</h3>
+            <p class="menu__card-price">¥650</p>
+          </div>
+        </article>
+        <!-- カード 2 -->
+        <article class="menu__card" data-aos="fade-up" data-aos-delay="100">
+          <img class="menu__card-img" src="img/cappuccino.jpg" alt="カプチーノ">
+          <div class="menu__card-body">
+            <h3 class="menu__card-name">カプチーノ</h3>
+            <p class="menu__card-price">¥700</p>
+          </div>
+        </article>
+        <!-- カード 3 -->
+        <article class="menu__card" data-aos="fade-up" data-aos-delay="150">
+          <img class="menu__card-img" src="img/espresso.jpg" alt="ダブルエスプレッソ">
+          <div class="menu__card-body">
+            <h3 class="menu__card-name">ダブルエスプレッソ</h3>
+            <p class="menu__card-price">¥600</p>
+          </div>
+        </article>
+        <!-- カード 4 -->
+        <article class="menu__card" data-aos="fade-up" data-aos-delay="200">
+          <img class="menu__card-img" src="img/cold-brew.jpg" alt="コールドブリュー">
+          <div class="menu__card-body">
+            <h3 class="menu__card-name">コールドブリュー</h3>
+            <p class="menu__card-price">¥720</p>
+          </div>
+        </article>
+        <!-- カード 5 -->
+        <article class="menu__card" data-aos="fade-up" data-aos-delay="250">
+          <img class="menu__card-img" src="img/night-blend.jpg" alt="ナイトブレンド">
+          <div class="menu__card-body">
+            <h3 class="menu__card-name">ナイトブレンド</h3>
+            <p class="menu__card-price">¥680</p>
+          </div>
+        </article>
+        <!-- カード 6 -->
+        <article class="menu__card" data-aos="fade-up" data-aos-delay="300">
+          <img class="menu__card-img" src="img/flat-white.jpg" alt="フラットホワイト">
+          <div class="menu__card-body">
+            <h3 class="menu__card-name">フラットホワイト</h3>
+            <p class="menu__card-price">¥720</p>
+          </div>
+        </article>
+        <!-- カード 7 -->
+        <article class="menu__card" data-aos="fade-up" data-aos-delay="350">
+          <img class="menu__card-img" src="img/Iced-cafe.jpg" alt="アイスカフェラテ">
+          <div class="menu__card-body">
+            <h3 class="menu__card-name">アイスカフェラテ</h3>
+            <p class="menu__card-price">¥780</p>
+          </div>
+        </article>
+        <!-- カード 8 -->
+        <article class="menu__card" data-aos="fade-up" data-aos-delay="400">
+          <img class="menu__card-img" src="img/dark-seasonal.jpg" alt="ダークシーズナル">
+          <div class="menu__card-body">
+            <h3 class="menu__card-name">ダークシーズナル</h3>
+            <p class="menu__card-price">¥750</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY
+  ================================================ -->
+  <section class="story" id="story">
+    <div class="story__inner" data-aos="fade-up">
+      <p class="story__eyebrow">OUR STORY</p>
+      <h2 class="story__heading">
+        The Art of<br>Everyday Coffee.
+      </h2>
+      <p class="story__text">スペシャルティコーヒーは、農家の努力と自然の恵みが重なった場所に生まれます。RAIKU COFFEEはその奇跡に敬意を払い、最高の状態でお届けすることを使命としています。</p>
+    </div>
+  </section>
+
+  <!-- ACCESS
+  ================================================ -->
+  <section class="access" id="access">
+    <div class="access__inner" data-aos="fade-up">
+      <p class="access__eyebrow">FIND US IN THE DARK</p>
+      <h2 class="access__heading">Come to the Night.</h2>
+      <div class="access__grid">
+        <dl class="access__info">
+          <div class="access__info-item">
+            <dt class="access__term">ADDRESS</dt>
+            <dd class="access__desc">〒060-0001 北海道札幌市中央区北1条西3丁目</dd>
+          </div>
+          <div class="access__info-item">
+            <dt class="access__term">ADDRESS</dt>
+            <dd class="access__desc">
+              月〜金 12:00–24:00<br>
+              土・日 14:00–26:00<br>
+              <span class="access__closed">月曜定休</span>
+            </dd>
+          </div>
+          <div class="access__info-item">
+            <dt class="access__term">CONTACT</dt>
+            <dd class="access__desc">011-000-0000</dd>
+          </div>
+        </dl>
+        <div class="access__map">
+          <p class="access__map-placeholder">MAP AREA</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER
+  ================================================ -->
+  <footer class="footer" id="footer">
+    <div class="footer__inner">
+      <p class="footer__logo">RAIKU COFFEE</p>
+      <nav class="footer__nav" aria-label="フッターナビゲーション">
+        <a class="footer__nav-link" href="#concept">CONCEPT</a>
+        <a class="footer__nav-link" href="#menu">MENU</a>
+        <a class="footer__nav-link" href="#access">ACCESS</a>
+      </nav>
+      <p class="footer__copy">&copy; 2025 SHIKI COFFEE</p>
+    </div>
+  </footer>
+
+  <!-- Scripts
+  ================================================ -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
